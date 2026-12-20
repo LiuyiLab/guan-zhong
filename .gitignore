@@ -1,0 +1,4 @@
+
+.privacy-local
+.env*
+__pycache__/

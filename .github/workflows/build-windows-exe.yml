@@ -17,6 +17,13 @@ jobs:
     steps:
       - name: Checkout source
         uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Check staged sources and history for private information
+        run: |
+          python privacy_scan.py
+          python privacy_scan.py --history
 
       - name: Set up Python
         uses: actions/setup-python@v5
@@ -31,6 +38,9 @@ jobs:
       - name: Build standalone EXE
         run: |
           pyinstaller --onefile --windowed --clean --name MDT-Weight-Management main.py
+
+      - name: Scan executable
+        run: python privacy_scan.py --package dist
 
       - name: Upload EXE artifact
         uses: actions/upload-artifact@v4
