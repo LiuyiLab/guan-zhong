@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>管重 · 门诊运动处方｜周计划版功能演示</title>
+<meta name="description" content="跟着一位虚构患者，看医生怎样核对运动耐受、调整首周训练量、安排复评。89 秒中文视频与逐步界面演示。">
+<meta property="og:title" content="管重 · 门诊运动处方"><meta property="og:image" content="https://liuyilab.github.io/guan-zhong/media/cover.jpg">
+<meta name="theme-color" content="#f3f8f6"><link rel="icon" href="media/logo.png">
+<link rel="stylesheet" href="show.css"><script defer src="show.js"></script>
+</head><body id="top">
+<header><nav class="wrap"><a class="logo" href="#top"><img src="media/logo.png" width="94" alt="管重"><span>门诊运动处方</span></a><div class="links"><a href="#demo">视频演示</a><a href="#visit">开方流程</a><a href="#edit">剂量对照</a><a href="#scope">常见问题</a></div><a class="gh" href="https://github.com/LiuyiLab/guan-zhong">GitHub ↗</a></nav></header>
+<main>
+<section class="hero" id="demo"><div class="wrap intro">
+<div class="lead"><div class="kicker"><i></i> 体重管理门诊　/　周计划版</div>
+<h1>管重<span>门诊运动处方</span></h1>
+<p>从患者能走几分钟开始，和她一起定下这周怎么练。医生核对首周建议、调整有氧和抗阻训练，再把复评安排写进处方。</p>
+<div class="buttons"><button class="primary" id="play"><span>▶</span> 观看 89 秒演示</button><a class="outline" href="#visit">逐步看界面　↓</a></div>
+<small>离线使用　 ·　 医生复核　 ·　 闭源展示</small></div>
+<div class="player"><div class="screen">
+<video id="film" controls playsinline preload="none" poster="media/cover.jpg" aria-label="管重门诊运动处方，虚构病例中文讲解，含内嵌字幕" src="media/demo.mp4"></video><button id="poster" aria-label="播放视频演示"><img src="media/cover.jpg" alt=""><span>▶</span></button>
+</div>
+<div class="caption"><span id="playing">01:29　中文讲解 · 虚构病例</span><span><a download="管重门诊运动处方-演示.mp4" href="media/demo.mp4">下载视频 ↓</a>　<a download="管重门诊运动处方.srt" href="media/demo.srt">字幕 ↓</a></span></div>
+<div class="chapters" aria-label="视频章节"><button data-time="0"><b>00:00</b>门诊问诊</button><button data-time="13.63"><b>00:13</b>活动耐受</button><button data-time="24.23"><b>00:24</b>生成候选</button><button data-time="43.23"><b>00:43</b>修改时长</button><button data-time="55.1"><b>00:55</b>周排期</button><button data-time="68.57"><b>01:08</b>随访趋势</button></div><div role="status" id="status"></div></div>
+</div></section>
+<section class="wrap section" id="visit"><div class="eyebrow">01　门诊实操</div>
+<h2>沿着一张处方，看医生怎么开</h2><p class="muted">林女士，42 岁，平时没有规律运动。以下界面来自周计划版内置的虚构病例，点击图片可放大。</p>
+<div class="tour"><div class="steps" aria-label="选择演示步骤"></div><div class="viewer"><div class="view-top"><span id="counter"></span><button id="zoom">放大原图 ↗</button></div>
+<button id="full" aria-label="放大当前界面"><img id="photo" src="media/intake.webp" alt="患者资料与本次处方概览"></button>
+<div class="explain"><h3 id="action"></h3><p id="detail"></p></div>
+<div class="pager"><button id="prev">← 上一步</button><button id="watch">▶ 看这一段</button><button id="next">下一步 →</button></div></div></div>
+</section>
+<section id="edit" class="compare"><div class="wrap section"><div class="eyebrow">02　医生微调</div>
+<h2>每次多走 1 分钟，一周会变多少？</h2><p class="muted">切换下方两张处方截图，看看时长和每周合计怎样一起变化。抗阻训练仍为每周 2 天。</p>
+<div class="choice"><button aria-pressed="true" data-dose="0">采用时 · 每次 5 分钟</button><button aria-pressed="false" data-dose="1">调整后 · 每次 6 分钟</button></div>
+<div class="calcs"><div class="math" aria-live="polite"><div><strong>3</strong><span>次 / 周</span></div>×<div><strong id="minutes">5</strong><span>分钟 / 次</span></div>＝<div><strong id="sum">15</strong><span>分钟 / 周</span></div></div>
+<button class="dosepic" aria-label="放大有氧处方"><img src="media/original.webp" alt="调整前的慢步行剂量表"></button></div>
+<p class="footnote">这里展示的是医生开出的训练量。患者实际走了几次、每次多久，需要在复诊时另外核对。</p></div></section>
+<section class="wrap section" id="review"><div class="eyebrow">03　复诊对照</div>
+<div class="review"><div><h2>两周后，回来聊什么？</h2>
+<p class="muted">这份示例处方约定两周后复评。先问实际执行情况，再对照历次记录，和患者商量下周的安排。</p>
+<ul><li>这两周走了几次，每次大约多久？</li><li>练完多久能恢复，有没有新的不适？</li><li>哪些动作容易坚持，哪些需要换掉？</li></ul>
+<button class="outline" data-jump="68.57">▶　看随访演示</button></div><figure><button class="trend" aria-label="放大随访曲线"><img src="media/trend.webp" loading="lazy" alt="四次虚构随访的体重、BMI、体脂率和每周处方有氧时长"></button><figcaption>内置虚构随访记录 · 曲线仅展示记录方式，不代表疗效</figcaption></figure></div>
+</section>
+<section id="scope"><div class="wrap section faq"><div><div class="eyebrow">04　常见问题</div><h2>使用与开放范围</h2></div><div>
+<details open><summary>现在可以下载软件或在线开方吗？</summary><p>管重门诊运动处方目前闭源。这里可以观看视频、放大界面和比较示例，没有开放软件下载、源代码或在线开方。</p></details>
+<details><summary>必须采用系统建议吗？</summary><p>医生可以先比较候选，采用后再修改，也可以从「手动开具」查找动作。正式处方须由医生结合本次评估确认。</p></details>
+<details><summary>每周的训练日一定要指定吗？</summary><p>可以按周频率开具，日期留作“自定”。需要时，可在「周排期」中逐次指定有氧训练日，另选抗阻训练日。</p></details>
+<details><summary>门诊里如何衔接上一次记录？</summary><p>软件提供历史记录、Excel 处方导入和管重复诊码入口。医生调入后逐项核对本次情况。请勿将病历、联系方式或处方文件提交到公开项目。</p></details>
+</div></div></section>
+</main>
+<footer><div class="wrap"><span>管重 · 门诊运动处方</span><a href="https://liuyilab.github.io/rehab-notes/">康复病程助手 ↗</a><a href="#top">回到顶部 ↑</a></div></footer>
+<dialog aria-label="界面大图"><div><strong></strong><button id="close">关闭 ×</button></div><img alt=""></dialog>
+</body></html>
