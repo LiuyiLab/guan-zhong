@@ -1,6 +1,8 @@
 # 管重 · 门诊运动处方
 
-面向体重管理门诊医生的离线运动处方工具。从问诊和运动前筛查开始，比较首周建议，调整有氧和抗阻剂量，再把复评安排写进处方。
+管重是一款面向体重管理门诊医生的离线运动处方工具。医生先核对运动前筛查结果，再与患者商量首周的步行时间和抗阻训练安排。调整每次时长和每周次数后，可以查看每周训练总量，复诊时再对照计划与实际完成情况。
+
+*Guan Zhong helps clinicians plan exercise prescriptions for weight management. The demo covers pre-exercise screening, weekly aerobic and resistance training plans, and follow-up visits.*
 
 **[进入功能展示页](https://liuyilab.github.io/guan-zhong/)**　 ·　 [观看 89 秒中文演示](https://liuyilab.github.io/guan-zhong/#demo)　 ·　 [逐步看界面](https://liuyilab.github.io/guan-zhong/#visit)　 ·　 [切换调整前后](https://liuyilab.github.io/guan-zhong/#edit)
 
